@@ -5,6 +5,8 @@
 
 ---
 
+கோலேப் - https://colab.research.google.com/drive/1osESYsyNqs6fLgkJmhcu35TbpixAFsSz#scrollTo=CX97CKmBXc2-
+
 ## 1. Project Overview
 
 The **Wikisource Quality & Effort Analyzer** is a Python-based analytical tool designed to measure and recognize the actual effort and quality of contributions made by Wikisource editors.
